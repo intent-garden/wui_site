@@ -1016,3 +1016,21 @@ html[lang=ru] .code-card pre {
 .release-notes code { font-family:var(--mono); }
 .release-links { display:flex; flex-wrap:wrap; gap:22px; margin-top:24px; }
 @media(max-width:900px) { .release-grid { grid-template-columns:1fr; } .release-card h3 { margin-top:18px; } .release-card { padding:22px; } }
+
+.lui p {
+    color:var(--muted);
+    line-height:1.75;
+    margin:22px 0
+}
+
+.lui .button {
+    margin:0 6px 8px 0
+}
+
+.lui img {
+    justify-self:center;
+    max-width:100%;
+    height:auto;
+    border-radius:8px;
+    box-shadow:0 12px 32px #202a2726
+}
